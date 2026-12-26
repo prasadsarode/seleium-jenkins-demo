@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# TestNG
+test-output/
+
+# OS
+.DS_Store
+Thumbs.db
